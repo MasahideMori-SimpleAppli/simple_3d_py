@@ -1,5 +1,9 @@
 # simple-3d
 
+> **This repository has moved.** From version 17.3.2, the Python version is developed in the same repository as the Dart version:
+> [simple_3d/python](https://github.com/MasahideMori-SimpleAppli/simple_3d/tree/main/python). Please send bug reports and feature requests there.
+> The contents of this repository are those of version 17.3.1.
+
 (en) This is the English README.  
 (ja) 日本語版は[こちら](https://github.com/MasahideMori-SimpleAppli/simple_3d_py/blob/main/README_JA.md)です。
 

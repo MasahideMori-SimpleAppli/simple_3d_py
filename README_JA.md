@@ -1,5 +1,9 @@
 # simple-3d
 
+> **このリポジトリは移転しました。** バージョン 17.3.2 以降、Python版は Dart版と同じリポジトリで開発しています:
+> [simple_3d/python](https://github.com/MasahideMori-SimpleAppli/simple_3d/tree/main/python)。不具合の報告や機能の要望は、そちらにお願いします。
+> このリポジトリの内容は、バージョン 17.3.1 のものです。
+
 日本語版の解説です。
 
 ## 概要
