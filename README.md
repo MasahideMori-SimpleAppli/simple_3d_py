@@ -1,6 +1,6 @@
 # simple-3d
 
-> **This repository has moved.** From version 17.3.2, the Python version is developed in the same repository as the Dart version:
+> **This repository has moved.** From version 18.0.0, the Python version is developed in the same repository as the Dart version:
 > [simple_3d/python](https://github.com/MasahideMori-SimpleAppli/simple_3d/tree/main/python). Please send bug reports and feature requests there.
 > The contents of this repository are those of version 17.3.1.
 
